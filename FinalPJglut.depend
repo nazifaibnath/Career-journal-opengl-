@@ -1,0 +1,14 @@
+# depslib dependency file v1.0
+1778105483 source:c:\opengl_project_cg\a visual journey through life progression\career\main.cpp
+	<windows.h>
+	<GL/glut.h>
+	<cmath>
+	<cstring>
+	<cstdio>
+	<mmsystem.h>
+
+1776416742 c:\program files (x86)\codeblocks\mingw\include\gl\glut.h
+	<windows.h>
+	<GL/gl.h>
+	<GL/glu.h>
+
